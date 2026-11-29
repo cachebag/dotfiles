@@ -136,6 +136,11 @@ PanelWindow {
             Layout.alignment: Qt.AlignVCenter
         }
 
+        BlueLight {
+            bar: bar
+            Layout.alignment: Qt.AlignVCenter
+        }
+
         Resources {
             Layout.alignment: Qt.AlignVCenter
         }
